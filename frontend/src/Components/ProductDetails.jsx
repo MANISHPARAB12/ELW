@@ -183,6 +183,7 @@ export const ProductDetails = () => {
             className={borrowSuccess ? "borrow-success" : "borrow-error"}
             role="status"
           >
+            {borrowSuccess ? "✓ " : "⚠ "}
             {borrowMessage}
           </p>
         )}

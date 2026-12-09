@@ -1,5 +1,5 @@
 
-import { Link, useNavigate } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
 import { useState, useEffect, useRef } from "react";
 import "../Css/Navbar.css";
 
@@ -93,26 +93,26 @@ export const Navbar = () => {
 
       <ul className={`nav-menu ${isOpen ? "active" : ""}`}>
         <li>
-          <Link to="/Home" className="nav-links" onClick={closeMenu}>
+          <NavLink to="/Home" className={({ isActive }) => `nav-links${isActive ? " active" : ""}`} onClick={closeMenu}>
             Home
-          </Link>
+          </NavLink>
         </li>
 
         <li>
-          <Link to="/MyBorrow" className="nav-links" onClick={closeMenu}>
-            MyBorrow
-          </Link>
+          <NavLink to="/MyBorrow" className={({ isActive }) => `nav-links${isActive ? " active" : ""}`} onClick={closeMenu}>
+            My Borrowing
+          </NavLink>
         </li>
 
         <li>
-          <Link to="/Contact" className="nav-links" onClick={closeMenu}>
+          <NavLink to="/Contact" className={({ isActive }) => `nav-links${isActive ? " active" : ""}`} onClick={closeMenu}>
             Contact
-          </Link>
+          </NavLink>
         </li>
         <li>
-          <Link to="/About" className="nav-links" onClick={closeMenu}>
-            About 
-          </Link>
+          <NavLink to="/About" className={({ isActive }) => `nav-links${isActive ? " active" : ""}`} onClick={closeMenu}>
+            About
+          </NavLink>
         </li>
 
         <li className="profile-menu-item">
